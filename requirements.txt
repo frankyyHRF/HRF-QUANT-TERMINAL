@@ -5,5 +5,8 @@ scipy
 fastdtw
 plotly
 git+https://github.com/rongardF/tvDatafeed.git
-
+streamlit
+requests
+ccxt
+pyarrow
 
